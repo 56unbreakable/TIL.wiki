@@ -1,1 +1,0 @@
-[sqld 공부](https://github.com/56unbreakable/TIL/wiki/sqld-%EA%B3%B5%EB%B6%80)
